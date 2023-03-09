@@ -1,0 +1,26 @@
+https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains an useful hint, let's make a note of them here:
+- document "FM_high_quality = true" and "FM_medium_quality = true"
+- take a look at default shortcuts in SDL version (I use only CTRL+ALT+A and CTRL+U)
+- screen shaking
+- DSP-based FLAC decoder (later extend to MP2)
+- some of the games contains PSG data for the SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
+- tell GCC to exclude those useless local (.L<number>) symbols
+- don't risk depletion of audio slots: https://github.com/scummvm/scummvm/pull/4687/files#r1096804842 (see also https://bugs.scummvm.org/ticket/14267)
+- document the minimal config: 32 MHz CPU (ideally 50 MHz) and 48 MB of TT RAM
+- separate data into data and themes directories
+- use `zip -0` for themes, it speeds up things a bit (10s in Hatari)
+- There's a huge speed difference between full (VGA) and demo (EGA) versions of "The Secret of Monkey Island". Full version works fine, demo version has constant multi-second pauses when moving the mouse cursor. Maybe it's related to VGA vs. EGA gfx?
+- With the new ScummVm version, the VGA (DOS) full SOMI version has very long pauses in cursor interaction, same as EGA version. Neither would be playable on TT.
+- quarter resolution for hicolor + hires games; maybe mono output?
+- games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323
+- ctpci support
+- Scumm::ScummEngine::testGfxUsageBit() called too often? (>4% of all calls, and uses >2% of all the CPU time)
+- Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys...
+- whenever I change the selection in the ScummVm game list, there's a long pause every time "Load..." button gets dimmed/undimmed.
+- Scumm::ScummEngine::remapPaletteColor(int, int, int, int) while dig startup
+- audio & double buffer profiling: https://www.atari-forum.com/viewtopic.php?p=443822#p443822 (tripled c2p calls against rectangles)
+- document "Enable low latency audio mode"
+- how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
+- take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
+- use `audio_buffer_size` as per https://docs.scummvm.org/en/v2.6.1/advanced_topics/understand_audio.html#audio-buffer-size
+- track the suspicious `Super()` usage
