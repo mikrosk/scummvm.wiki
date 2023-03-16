@@ -19,8 +19,10 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - whenever I change the selection in the ScummVm game list, there's a long pause every time "Load..." button gets dimmed/undimmed.
 - Scumm::ScummEngine::remapPaletteColor(int, int, int, int) while dig startup
 - audio & double buffer profiling: https://www.atari-forum.com/viewtopic.php?p=443822#p443822 (tripled c2p calls against rectangles)
-- document "Enable low latency audio mode"
+- document "Enable low latency audio mode" (and check its impact)
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
 - take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
 - use `audio_buffer_size` as per https://docs.scummvm.org/en/v2.6.1/advanced_topics/understand_audio.html#audio-buffer-size
-- track the suspicious `Super()` usage
+- replace `clock` / `usleep` with custom code so `Super` isn't called that much
+- SCI engine uses a _lot_ of malloc / free calls! (Atari Leisure Suit Larry II, Leisure Suit Larry - Love for Sail, Freddy Pharkas: Frontier Pharmacist, Gabriel Knight: Sins of the Fathers)
+- document huge `OPL::MAME::YM3812UpdateOne` impact
