@@ -12,7 +12,7 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - There's a huge speed difference between full (VGA) and demo (EGA) versions of "The Secret of Monkey Island". Full version works fine, demo version has constant multi-second pauses when moving the mouse cursor. Maybe it's related to VGA vs. EGA gfx?
 - With the new ScummVm version, the VGA (DOS) full SOMI version has very long pauses in cursor interaction, same as EGA version. Neither would be playable on TT.
 - quarter resolution for hicolor + hires games; maybe mono output?
-- games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323
+- games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589
 - ctpci support
 - Scumm::ScummEngine::testGfxUsageBit() called too often? (>4% of all calls, and uses >2% of all the CPU time)
 - Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys...
