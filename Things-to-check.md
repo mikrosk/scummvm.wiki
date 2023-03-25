@@ -24,5 +24,5 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
 - use `audio_buffer_size` as per https://docs.scummvm.org/en/v2.6.1/advanced_topics/understand_audio.html#audio-buffer-size
 - replace `clock` / `usleep` with custom code so `Super` isn't called that much
-- SCI engine uses a _lot_ of malloc / free calls! (Atari Leisure Suit Larry II, Leisure Suit Larry - Love for Sail, Freddy Pharkas: Frontier Pharmacist, Gabriel Knight: Sins of the Fathers)
+- ~~SCI engine uses a _lot_ of malloc / free calls! (Atari Leisure Suit Larry II, Leisure Suit Larry - Love for Sail, Freddy Pharkas: Frontier Pharmacist, Gabriel Knight: Sins of the Fathers)~~ (fixed by dlmalloc)
 - document huge `OPL::MAME::YM3812UpdateOne` impact
