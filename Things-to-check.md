@@ -15,7 +15,7 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589
 - ctpci support
 - Scumm::ScummEngine::testGfxUsageBit() called too often? (>4% of all calls, and uses >2% of all the CPU time)
-- Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys...
+- Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys... (https://www.atari-forum.com/viewtopic.php?p=444236#p444236)
 - ~~whenever I change the selection in the ScummVm game list, there's a long pause every time "Load..." button gets dimmed/undimmed.~~ (see https://bugs.scummvm.org/ticket/14364)
 - Scumm::ScummEngine::remapPaletteColor(int, int, int, int) while dig startup
 - audio & double buffer profiling: https://www.atari-forum.com/viewtopic.php?p=443822#p443822 (tripled c2p calls against rectangles)
