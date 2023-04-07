@@ -18,3 +18,4 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
 - document huge `OPL::MAME::YM3812UpdateOne` impact
 - Gobliiins: https://www.atari-forum.com/viewtopic.php?p=444994#p444994
+- addDirtyRects is stupid: https://www.atari-forum.com/viewtopic.php?p=445237#p445237
