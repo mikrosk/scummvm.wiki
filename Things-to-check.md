@@ -19,3 +19,4 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - document huge `OPL::MAME::YM3812UpdateOne` impact
 - Gobliiins: https://www.atari-forum.com/viewtopic.php?p=444994#p444994
 - addDirtyRects is stupid: https://www.atari-forum.com/viewtopic.php?p=445237#p445237
+- supervidel seems to be broken, at least in asylum
