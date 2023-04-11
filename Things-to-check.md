@@ -8,7 +8,7 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - separate data into data and themes directories
 - use `zip -0` for themes, it speeds up things a bit (10s in Hatari)
 - quarter resolution for hicolor + hires games; maybe mono output?
-- games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589
+- games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589, updated: https://www.atari-forum.com/viewtopic.php?p=445314#p445314
 - ctpci support
 - Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys... (https://www.atari-forum.com/viewtopic.php?p=444236#p444236)
 - ~~whenever I change the selection in the ScummVm game list, there's a long pause every time "Load..." button gets dimmed/undimmed.~~ (see https://bugs.scummvm.org/ticket/14364)
