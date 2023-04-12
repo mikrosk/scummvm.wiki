@@ -21,3 +21,4 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - supervidel seems to be broken, at least in asylum
 - don't restore cursor if a rectangle already covered it
 - copy readme.txt in the script (also do the zip thing)
+- return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
