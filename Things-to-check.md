@@ -22,3 +22,4 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - don't restore cursor if a rectangle already covered it
 - copy readme.txt in the script (also do the zip thing)
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
+- tt + ff on = frozen subs, as seen in aranym from time to time...
