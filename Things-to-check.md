@@ -11,7 +11,6 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589, updated: https://www.atari-forum.com/viewtopic.php?p=445314#p445314
 - ctpci support
 - Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys... (https://www.atari-forum.com/viewtopic.php?p=444236#p444236)
-- ~~whenever I change the selection in the ScummVm game list, there's a long pause every time "Load..." button gets dimmed/undimmed.~~ (see https://bugs.scummvm.org/ticket/14364)
 - Scumm::ScummEngine::remapPaletteColor(int, int, int, int) while dig startup
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
