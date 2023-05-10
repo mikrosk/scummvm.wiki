@@ -7,7 +7,7 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - document the minimal config: 32 MHz CPU (ideally 50 MHz) and 48 MB of TT RAM
 - quarter resolution for hicolor + hires games; maybe mono output?
 - games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589, updated: https://www.atari-forum.com/viewtopic.php?p=445314#p445314
-- ctpci support
+- ctpci support (single buffering only, at least for now and no VBL)
 - Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys... (https://www.atari-forum.com/viewtopic.php?p=444236#p444236)
 - Scumm::ScummEngine::remapPaletteColor(int, int, int, int) while dig startup
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
