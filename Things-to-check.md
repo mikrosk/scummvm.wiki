@@ -20,3 +20,5 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
 - corrupted cursor in small scale (even in 640x480!)
 - pitch & cursor problems
+- -ffast-math, -no-rtti (perhaps not...), -fno-exceptions...
+- no 16-bit audio -> mute, aes refresh when error()
