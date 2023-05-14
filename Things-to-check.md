@@ -22,3 +22,4 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - pitch & cursor problems
 - -ffast-math, -no-rtti (perhaps not...), -fno-exceptions...
 - no 16-bit audio -> mute, aes refresh when error()
+- try the testbed for codecs: https://github.com/scummvm/scummvm/pull/4832#issuecomment-1497179364
