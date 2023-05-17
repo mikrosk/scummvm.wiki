@@ -19,7 +19,8 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - don't restore cursor if a rectangle already covered it
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
 - corrupted cursor in small scale (even in 640x480!)
-- pitch & cursor problems
+- pitch problems
 - -ffast-math, -no-rtti (perhaps not...), -fno-exceptions...
 - no 16-bit audio -> mute, aes refresh when error()
 - try the testbed for codecs: https://github.com/scummvm/scummvm/pull/4832#issuecomment-1497179364
+- check Common::XMLParser::parse() time
