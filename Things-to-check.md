@@ -18,6 +18,5 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - supervidel seems to be broken, at least in asylum
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
 - corrupted cursor in small scale (even in 640x480!)
-- no 16-bit audio -> mute, aes refresh when error()
 - try the testbed for codecs: https://github.com/scummvm/scummvm/pull/4832#issuecomment-1497179364
 - check Common::XMLParser::parse() time
