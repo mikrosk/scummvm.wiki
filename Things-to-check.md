@@ -1,5 +1,4 @@
 https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains an useful hint, let's make a note of them here:
-- document "FM_high_quality = true" and "FM_medium_quality = true"
 - take a look at default shortcuts in SDL version (I use only CTRL+ALT+A and CTRL+U)
 - screen shaking
 - DSP-based FLAC decoder (later extend to MP2)
@@ -13,7 +12,6 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
 - take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
-- document huge `OPL::MAME::YM3812UpdateOne` impact
 - Gobliiins: https://www.atari-forum.com/viewtopic.php?p=444994#p444994
 - supervidel seems to be broken, at least in asylum
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
