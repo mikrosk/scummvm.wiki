@@ -22,3 +22,4 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
   Common::wrapBufferedWriteStream and disabling stdio buffering
 - don't hardcode some of the buffers for cacheing purposes, determine the size
   based on amount of free RAM
+- command line starting doesn't seem to work?
