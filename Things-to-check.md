@@ -4,7 +4,6 @@ Usability:
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 
 To check:
-- ctpci support (single buffering only, at least for now and no VBL)
 - engines based on Graphics::Screen don't have to use my chunky buffer (however it may be tricky to detect this situation) (cur/previous source + fullscreen update?)
 - don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - supervidel seems to be broken, at least in asylum
@@ -28,6 +27,7 @@ Research:
 
 Possible but unlikely:
 - quarter resolution for hicolor + hires games; maybe mono output?
+- ctpci support (single buffering only, at least for now and no VBL; can be checked also on TT+Mach64 but unlikely to find a solution except writing to current resolution...)
 
 Other:
 - games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589, updated: https://www.atari-forum.com/viewtopic.php?p=445314#p445314
