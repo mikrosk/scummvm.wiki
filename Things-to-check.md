@@ -3,7 +3,6 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - screen shaking
 - DSP-based FLAC decoder (later extend to MP2)
 - some of the games contains PSG data for the SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
-- document the minimal config: 32 MHz CPU (ideally 50 MHz) and 48 MB of TT RAM
 - quarter resolution for hicolor + hires games; maybe mono output?
 - games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589, updated: https://www.atari-forum.com/viewtopic.php?p=445314#p445314
 - ctpci support (single buffering only, at least for now and no VBL)
