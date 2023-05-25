@@ -16,3 +16,12 @@ https://www.atari-forum.com/viewtopic.php?t=42429 contains occasionally contains
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
 - try the testbed for codecs: https://github.com/scummvm/scummvm/pull/4832#issuecomment-1497179364
 - check Common::XMLParser::parse() time
+- beg_update if aes detected...
+- engines based on Graphics::Screen don't have to use my chunky buffer (however
+  it may be tricky to detect this situation)
+- increase file buffer size with setvbuf or by using
+  Common::wrapBufferedWriteStream and disabling stdio buffering
+- don't hardcode some of the buffers for cacheing purposes, determine the size
+  based on amount of free RAM
+- don't hardcode some of the buffers for cacheing purposes, determine the size
+  based on amount of free RAM
