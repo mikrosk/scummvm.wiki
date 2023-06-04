@@ -8,7 +8,6 @@ To check:
 - don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - supervidel seems to be broken, at least in asylum
 - beg_update if aes detected...
-- command line starting doesn't seem to work?
 - no key click after exit (even though I'm doing SND_RESET, hm...)
 
 Profiling:
