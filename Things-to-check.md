@@ -8,6 +8,7 @@ To check:
 - don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - supervidel seems to be broken, at least in asylum
 - no key click after exit (even though I'm doing SND_RESET, hm...)
+- Lands of Lore: the Throne of Chaos: But I noticed that intro is constantly opening, reading and closing nearly 7MB "introvoc.pak". Maybe the problem on real machine is disk access?
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
