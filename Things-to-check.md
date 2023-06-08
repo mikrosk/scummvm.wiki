@@ -14,7 +14,6 @@ Profiling:
 - Scumm::ScummEngine::remapPaletteColor(int, int, int, int) while dig startup
 - Gobliiins: https://www.atari-forum.com/viewtopic.php?p=444994#p444994
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
-- check Common::XMLParser::parse() time
 - increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
 
 Research:
