@@ -15,7 +15,6 @@ Profiling:
 - Gobliiins: https://www.atari-forum.com/viewtopic.php?p=444994#p444994
 - return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
 - increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
-- Asylum seems incredibly slow even on CT60+SV...
 
 Research:
 - some of the games contains PSG data for the SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
