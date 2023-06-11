@@ -7,6 +7,7 @@ To check:
 - engines based on Graphics::Screen don't have to use my chunky buffer (however it may be tricky to detect this situation) (cur/previous source + fullscreen update?)
 - don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - no key click after exit (even though I'm doing SND_RESET, hm...)
+- check percentage fllled of screen in addDirtyRects; check same/nearly same rects avoid adding?
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
