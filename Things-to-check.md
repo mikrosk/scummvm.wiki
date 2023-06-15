@@ -11,6 +11,7 @@ To check:
 - exit code hires vs 16bit
 - future wars
 - adding new game (root, macresman, general algorithm)
+- nature of copyRectToScreen when walking
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
