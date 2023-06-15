@@ -12,6 +12,7 @@ To check:
 - future wars
 - adding new game (root, macresman, general algorithm)
 - nature of copyRectToScreen when walking
+- overlay without middle buffer
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
