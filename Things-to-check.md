@@ -14,6 +14,7 @@ To check:
 - nature of copyRectToScreen when walking
 - overlay without middle buffer
 - direct draw with c2p
+- output_rate on TT seems to use falcon numbers... 
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
