@@ -9,7 +9,6 @@ To check:
 - no key click after exit (even though I'm doing SND_RESET, hm...)
 - check percentage fllled of screen in addDirtyRects; check same/nearly same rects avoid adding?
 - exit code hires vs 16bit
-- future wars
 - adding new game (root, macresman, general algorithm)
 - nature of copyRectToScreen when walking
 - overlay without middle buffer
