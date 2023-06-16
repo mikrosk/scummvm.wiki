@@ -12,7 +12,6 @@ To check:
 - nature of copyRectToScreen when walking
 - overlay without middle buffer
 - direct draw with c2p
-- output_rate on TT seems to use falcon numbers... 
 - BPS8C shouldn't use supervidel regs...
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 
