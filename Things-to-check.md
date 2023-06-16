@@ -14,6 +14,8 @@ To check:
 - overlay without middle buffer
 - direct draw with c2p
 - output_rate on TT seems to use falcon numbers... 
+- BPS8C shouldn't use supervidel regs...
+- https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
