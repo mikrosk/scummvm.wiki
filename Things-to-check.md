@@ -1,6 +1,5 @@
 Usability:
 - take a look at default shortcuts in SDL version (I use only CTRL+ALT+A and CTRL+U)
-- screen shaking
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 
 To check:
