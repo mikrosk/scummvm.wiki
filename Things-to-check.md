@@ -11,7 +11,6 @@ To check:
 - nature of copyRectToScreen when walking
 - overlay without middle buffer
 - direct draw with c2p
-- BPS8C shouldn't use supervidel regs...
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer
 
