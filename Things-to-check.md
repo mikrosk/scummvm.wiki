@@ -14,6 +14,7 @@ To check:
 - direct draw with c2p
 - BPS8C shouldn't use supervidel regs...
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
+-ST RAM mix buffer
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
