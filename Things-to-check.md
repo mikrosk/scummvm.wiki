@@ -12,7 +12,7 @@ To check:
 - overlay without middle buffer
 - direct draw with c2p
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
-- ST RAM mix buffer
+- ST RAM mix buffer, memset in mixer code
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
