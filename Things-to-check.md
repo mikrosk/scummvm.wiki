@@ -14,6 +14,7 @@ To check:
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer, memset in mixer code
 - tooltips (antoniou79 has worked on it, ask him for advice?)
+- indy4's screen shaking: after K.O. it would enter an infinite loop on TT...
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
