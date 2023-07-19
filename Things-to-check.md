@@ -36,6 +36,7 @@ Research:
 Possible but unlikely:
 - quarter resolution for hicolor + hires games; maybe mono output?
 - ctpci support (single buffering only, at least for now and no VBL; can be checked also on TT+Mach64 but unlikely to find a solution except writing to current resolution...)
+- external player support https://www.atari-forum.com/viewtopic.php?p=449019#p449019
 
 Other:
 - games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589, updated: https://www.atari-forum.com/viewtopic.php?p=445314#p445314
