@@ -9,7 +9,6 @@ To check:
 - check percentage fllled of screen in addDirtyRects; check same/nearly same rects avoid adding?
 - adding new game (root, macresman, general algorithm)
 - nature of copyRectToScreen when walking
-- overlay without middle buffer
 - direct draw with c2p
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer, memset in mixer code
