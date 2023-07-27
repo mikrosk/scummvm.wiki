@@ -15,7 +15,6 @@ To check:
 - tooltips (antoniou79 has worked on it, ask him for advice?)
 - indy4's screen shaking: after K.O. it would enter an infinite loop on TT...
 - 8+3 filenames: https://www.atari-forum.com/viewtopic.php?p=448570#p448570
-- remove useless files: https://www.atari-forum.com/viewtopic.php?p=448633#p448633
 - FW click during intro in Hatari (not Aranym) freezes everything
 
 Profiling:
