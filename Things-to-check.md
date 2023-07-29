@@ -3,15 +3,13 @@ Usability:
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 
 To check:
-- engines based on Graphics::Screen don't have to use my chunky buffer (however it may be tricky to detect this situation) (cur/previous source + fullscreen update?)
 - don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - no key click after exit (even though I'm doing SND_RESET, hm...)
 - check percentage fllled of screen in addDirtyRects; check same/nearly same rects avoid adding?
 - adding new game (root, macresman, general algorithm)
 - nature of copyRectToScreen when walking
-- direct draw with c2p
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
-- ST RAM mix buffer, memset in mixer code
+- ST RAM mix buffer, memset in mixer code instead of mixing silence
 - tooltips (antoniou79 has worked on it, ask him for advice?)
 - indy4's screen shaking: after K.O. it would enter an infinite loop on TT...
 - 8+3 filenames: https://www.atari-forum.com/viewtopic.php?p=448570#p448570
