@@ -3,9 +3,8 @@ Usability:
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 
 To check:
-- don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - no key click after exit (even though I'm doing SND_RESET, hm...)
-- check percentage fllled of screen in addDirtyRects; check same/nearly same rects avoid adding?
+- check percentage fllled of screen in addDirtyRects
 - adding new game (root, macresman, general algorithm)
 - nature of copyRectToScreen when walking
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
@@ -30,6 +29,7 @@ Research:
 - in general try the `test` directory
 
 Possible but unlikely:
+- don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - quarter resolution for hicolor + hires games; maybe mono output?
 - ctpci support (single buffering only, at least for now and no VBL; can be checked also on TT+Mach64 but unlikely to find a solution except writing to current resolution...)
 - external player support https://www.atari-forum.com/viewtopic.php?p=449019#p449019
