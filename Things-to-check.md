@@ -6,7 +6,6 @@ To check:
 - no key click after exit (even though I'm doing SND_RESET, hm...)
 - check percentage fllled of screen in addDirtyRects
 - adding new game (root, macresman, general algorithm)
-- nature of copyRectToScreen when walking
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer, memset in mixer code instead of mixing silence
 - tooltips (antoniou79 has worked on it, ask him for advice?)
