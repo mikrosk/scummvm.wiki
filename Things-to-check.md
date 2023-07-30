@@ -11,6 +11,7 @@ To check:
 - indy4's screen shaking: after K.O. it would enter an infinite loop on TT...
 - 8+3 filenames: https://www.atari-forum.com/viewtopic.php?p=448570#p448570
 - FW click during intro in Hatari (not Aranym) freezes everything
+- testbed video player: is it any faster?
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
