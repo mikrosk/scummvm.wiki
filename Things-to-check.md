@@ -9,7 +9,6 @@ To check:
 - ST RAM mix buffer, memset in mixer code instead of mixing silence
 - tooltips (antoniou79 has worked on it, ask him for advice?)
 - indy4's screen shaking: after K.O. it would enter an infinite loop on TT...
-- 8+3 filenames: https://www.atari-forum.com/viewtopic.php?p=448570#p448570
 - FW click during intro in Hatari (not Aranym) freezes everything
 - testbed video player: is it any faster?
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
@@ -33,6 +32,7 @@ Possible but unlikely:
 - quarter resolution for hicolor + hires games; maybe mono output?
 - ctpci support (single buffering only, at least for now and no VBL; can be checked also on TT+Mach64 but unlikely to find a solution except writing to current resolution...)
 - external player support https://www.atari-forum.com/viewtopic.php?p=449019#p449019
+- 8+3 filenames: https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
 
 Other:
 - games to test on TT030: https://www.atari-forum.com/viewtopic.php?p=443323#p443323 & https://www.atari-forum.com/viewtopic.php?p=444589#p444589, updated: https://www.atari-forum.com/viewtopic.php?p=445314#p445314
