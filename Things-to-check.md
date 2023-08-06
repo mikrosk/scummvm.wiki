@@ -3,13 +3,12 @@ Usability:
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 
 To check:
-- adding new game (root, macresman, general algorithm)
+- adding new game (root, **macresman**, general algorithm)
 - check percentage fllled of screen in addDirtyRects
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer, memset in mixer code instead of mixing silence
 - tooltips (antoniou79 has worked on it, ask him for advice?)
 - indy4's screen shaking: after K.O. it would enter an infinite loop on TT...
-- FW click during intro in Hatari (not Aranym) freezes everything
 - testbed video player: is it any faster?
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
 
