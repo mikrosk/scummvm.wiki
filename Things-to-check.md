@@ -3,7 +3,7 @@ Usability:
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
 
 To check:
-- adding new game (root, **macresman**, general algorithm)
+- adding new game (general algorithm: first check available files, then compare?)
 - check percentage fllled of screen in addDirtyRects
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer, memset in mixer code instead of mixing silence
