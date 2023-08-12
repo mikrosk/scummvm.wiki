@@ -10,7 +10,7 @@ To check:
 - tooltips (antoniou79 has worked on it, ask him for advice?)
 - testbed video player: is it any faster?
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
-- optimize the c2p routines (register usage...)
+- optimize the c2p routines (register reusage...)
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
