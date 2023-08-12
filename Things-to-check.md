@@ -8,7 +8,6 @@ To check:
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer, memset in mixer code instead of mixing silence
 - tooltips (antoniou79 has worked on it, ask him for advice?)
-- indy4's screen shaking: after K.O. it would enter an infinite loop on TT...
 - testbed video player: is it any faster?
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
 
