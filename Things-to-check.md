@@ -7,7 +7,7 @@ To check:
 - adding new game (general algorithm: first check available files, then compare?)
 - check percentage fllled of screen in addDirtyRects
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
-- ST RAM mix buffer, memset in mixer code instead of mixing silence
+- ST RAM mix buffer, memset in mixer code instead of mixing silence (https://www.atari-forum.com/viewtopic.php?p=448188#p448188)
 - tooltips (antoniou79 has worked on it, ask him for advice?)
 - testbed video player: is it any faster?
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
