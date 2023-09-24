@@ -18,9 +18,6 @@ To check:
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
-- Graphics::ManagedSurface::setPalette() while scrolling up and down in the game list using keys... (https://www.atari-forum.com/viewtopic.php?p=444236#p444236)
-- Scumm::ScummEngine::remapPaletteColor(int, int, int, int) while dig startup
-- return to zork is suspiciously slow with audio buffer = 1024: https://www.atari-forum.com/viewtopic.php?p=445642#p445642
 - increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
 - rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
 
