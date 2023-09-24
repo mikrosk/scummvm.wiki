@@ -5,8 +5,6 @@ Usability:
 
 To check:
 - adding new game (general algorithm: first check available files, then compare?)
-- fix and speedup sprits: https://www.atari-forum.com/viewtopic.php?p=449462#p449462
-- check another speedup: https://discord.com/channels/581224060529148060/1142181507713220661/1153364600566333440
 - check percentage fllled of screen in addDirtyRects
 - https://www.atari-forum.com/viewtopic.php?p=448071#p448071
 - ST RAM mix buffer, memset in mixer code instead of mixing silence (https://www.atari-forum.com/viewtopic.php?p=448188#p448188)
