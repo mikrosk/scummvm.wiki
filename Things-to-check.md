@@ -12,7 +12,6 @@ To check:
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
 - optimize the c2p routines (register reusage...)
 - dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
-- external DSP clock
 - adapt mixer frequency to each game
 
 Profiling:
