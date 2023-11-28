@@ -15,6 +15,7 @@ To check:
 - adapt mixer frequency to each game
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate
+- fake_rate (44100 ~= 49170 etc) to avoid resampling
 - devconnect ext clock workaround for tos 4.01/4.02 ?
 
 Profiling:
