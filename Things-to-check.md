@@ -15,7 +15,7 @@ To check:
 - adapt mixer frequency to each game
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate
-- devconnect workaround for tos 4.01/4.02 ?
+- devconnect ext clock workaround for tos 4.01/4.02 ?
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
