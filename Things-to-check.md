@@ -17,6 +17,7 @@ To check:
 - custom sample_rate per game rate
 - fake_rate (44100 ~= 49170 etc) to avoid resampling
 - devconnect ext clock workaround for tos 4.01/4.02 ?
+- allocate supervidel memory using dlmalloc
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
