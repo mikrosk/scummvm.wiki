@@ -12,13 +12,13 @@ To check:
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
 - optimize the c2p routines (register reusage...)
 - dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
-- adapt mixer frequency to each game
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate
 - fake_rate (44100 ~= 49170 etc) to avoid resampling
 - devconnect ext clock workaround for tos 4.01/4.02 ?
 - allocate supervidel memory using dlmalloc
 - automatically detect when to copy fullscreen data without middle buffer?
+- don't call buffptr() but let an interrupt to set a flag and check that
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
