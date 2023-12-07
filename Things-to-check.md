@@ -14,7 +14,7 @@ To check:
 - dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate
-- fake_rate (44100 ~= 49170 etc) to avoid resampling
+- fake_rate (44100 ~= 49170 etc) to avoid resampling (this could also help for aranym if its config file has 44100)
 - devconnect ext clock workaround for tos 4.01/4.02 ?
 - allocate supervidel memory using dlmalloc
 - automatically detect when to copy fullscreen data without middle buffer?
