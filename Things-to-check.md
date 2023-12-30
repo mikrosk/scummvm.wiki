@@ -19,7 +19,8 @@ To check:
 - allocate supervidel memory using dlmalloc
 - automatically detect when to copy fullscreen data without middle buffer?
 - don't call buffptr() but let an interrupt to set a flag and check that
-- add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc)
+- add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
+- title placement: https://bugs.scummvm.org/ticket/14774
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
