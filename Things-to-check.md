@@ -21,6 +21,7 @@ To check:
 - don't call buffptr() but let an interrupt to set a flag and check that
 - add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
 - title placement: https://bugs.scummvm.org/ticket/14774
+- maybe disable the sample loop flag? it's more annoying than useful and scummvm doesn't depend on it
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
