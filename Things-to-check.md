@@ -16,7 +16,6 @@ To check:
 - custom sample_rate per game rate
 - fake_rate (44100 ~= 49170 etc) to avoid resampling (this could also help for aranym if its config file has 44100)
 - devconnect ext clock workaround for tos 4.01/4.02 ?
-- allocate supervidel memory using dlmalloc
 - automatically detect when to copy fullscreen data without middle buffer?
 - add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
 - title placement: https://bugs.scummvm.org/ticket/14774
