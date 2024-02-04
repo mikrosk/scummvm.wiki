@@ -6,7 +6,8 @@ Usability:
 To check:
 - adding new game (general algorithm: first check available files, then compare?)
 - check percentage fllled of screen in addDirtyRects
-- https://www.atari-forum.com/viewtopic.php?p=448071#p448071
+- NOVA / SDL screen setup routines
+- fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - tooltips (antoniou79 has worked on it, ask him for advice?)
 - testbed video player: is it any faster?
 - report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
