@@ -31,11 +31,11 @@ Research:
 - take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
 - try the testbed for codecs: https://github.com/scummvm/scummvm/pull/4832#issuecomment-1497179364
 - in general try the `test` directory
+- check atari st (4bpp) and amiga (5/6bpp) games whether they can be handled with a faster c2p?
 
 Possible but unlikely:
 - don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - quarter resolution for hicolor + hires games; maybe mono output?
-- ctpci support (single buffering only, at least for now and no VBL; can be checked also on TT+Mach64 but unlikely to find a solution except writing to current resolution...)
 - external player support https://www.atari-forum.com/viewtopic.php?p=449019#p449019
 - 8+3 filenames: https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
 
