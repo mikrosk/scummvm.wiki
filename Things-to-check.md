@@ -20,7 +20,7 @@ To check:
 - automatically detect when to copy fullscreen data without middle buffer?
 - add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
 - title placement: https://bugs.scummvm.org/ticket/14774
-- put flags/stack into makefile ("make dist-generic") so I don't have to remember about it all the time when testing
+- put flags/stack into makefile ("make dist-generic" or better "make atari") so I don't have to remember about it all the time when testing ... removed because of mint/mintelf handling
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
