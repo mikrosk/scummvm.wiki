@@ -9,8 +9,6 @@ To check:
 - NOVA / SDL screen setup routines
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - tooltips (antoniou79 has worked on it, ask him for advice?)
-- testbed video player: is it any faster?
-- report (per engine) performance issues in bug tracker (gob, asylum, ...) (tag those issues with "performance" or similar)
 - optimize the c2p routines (register reusage...)
 - dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
 - optimized path for in:22050 -> out:44100
@@ -27,6 +25,7 @@ Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
 - increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
 - rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
+- report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with "performance" or similar)
 
 Research:
 - some of the games contains PSG data for the SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
