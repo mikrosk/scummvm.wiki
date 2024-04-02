@@ -14,8 +14,9 @@ To check:
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate
 - fake_rate (44100 ~= 49170 etc) to avoid resampling (this could also help for aranym if its config file has 44100)
-- devconnect ext clock workaround for tos 4.01/4.02 ?
+- devconnect ext clock workaround for tos 4.01/4.02 ? (also see the PR for another bug...)
 - fix 6.25 MHz (CCLK_6K) on falcon
+- set null to midi in full: https://bugs.scummvm.org/ticket/14793
 - automatically detect when to copy fullscreen data without middle buffer?
 - add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
   - https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
