@@ -1,7 +1,6 @@
 Usability:
 - take a look at default shortcuts in SDL version (I use only CTRL+ALT+A and CTRL+U)
 - ~~document "Enable low latency audio mode" (and check its impact)~~ (doesn't seem to help: https://www.atari-forum.com/viewtopic.php?p=445009#p445009)
-- https://freemint.github.io/tos.hyp/en/bios_sysvars.html#conterm
 
 To check:
 - adding new game (general algorithm: first check available files, then compare?)
