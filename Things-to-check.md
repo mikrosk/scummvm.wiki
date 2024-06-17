@@ -31,7 +31,7 @@ Profiling:
 - report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with "performance" or similar)
 
 Research:
-- some of the games contains PSG data for the SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
+- AGI, Kyra, SCI and SCUMM engines all have separate implementations of PCjr/SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
 - take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
 - try the testbed for codecs: https://github.com/scummvm/scummvm/pull/4832#issuecomment-1497179364
 - in general try the `test` directory
