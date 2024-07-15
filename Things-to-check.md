@@ -20,7 +20,6 @@ To check:
 - put flags/stack into makefile ("make dist-generic" or better "make atari") so I don't have to remember about it all the time when testing ... removed because of mint/mintelf handling
 - the feeble files intro runs fast as hell without speech and without music (https://www.atari-forum.com/viewtopic.php?p=461753#p461753) ... test the file buffer increase (see bellow)
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
-- proc3 (& rle decoder) being bottleneck: https://www.atari-forum.com/viewtopic.php?p=462442#p462442
 -  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - eero's somi experiments: https://www.atari-forum.com/viewtopic.php?p=462444#p462444
 
@@ -29,6 +28,7 @@ Profiling:
 - increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
 - rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
 - report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with "performance" or similar)
+- proc3 (& rle decoder) being bottleneck: https://www.atari-forum.com/viewtopic.php?p=462442#p462442
 
 Research:
 - AGI, Kyra, SCI and SCUMM engines all have separate implementations of PCjr/SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
