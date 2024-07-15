@@ -17,7 +17,6 @@ To check:
 - add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
   - https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
 - title placement: https://bugs.scummvm.org/ticket/14774
-- put flags/stack into makefile ("make dist-generic" or better "make atari") so I don't have to remember about it all the time when testing ... removed because of mint/mintelf handling ... why --host triple doesn't work for us?
 - the feeble files intro runs fast as hell without speech and without music (https://www.atari-forum.com/viewtopic.php?p=461753#p461753) ... test the file buffer increase (see bellow)
 -  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - eero's somi experiments: https://www.atari-forum.com/viewtopic.php?p=462444#p462444
