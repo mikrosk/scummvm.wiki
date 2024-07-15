@@ -40,6 +40,7 @@ Research:
 Possible but unlikely:
 - don't hardcode some of the buffers for cacheing purposes, determine the size based on amount of free RAM
 - quarter resolution for hicolor + hires games; maybe mono output?
+  - similarly, 640x480 games in 320x240? (special c2p required)
 - external player support https://www.atari-forum.com/viewtopic.php?p=449019#p449019
 
 Other:
