@@ -28,6 +28,7 @@ Profiling:
 - report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with "performance" or similar)
 - proc3 (& rle decoder) being bottleneck: https://www.atari-forum.com/viewtopic.php?p=462442#p462442
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
+- restrict keyword
 
 Research:
 - AGI, Kyra, SCI and SCUMM engines all have separate implementations of PCjr/SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
