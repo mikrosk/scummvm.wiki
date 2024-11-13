@@ -17,7 +17,6 @@ To check:
   - https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
 - the feeble files intro runs fast as hell without speech and without music (https://www.atari-forum.com/viewtopic.php?p=461753#p461753) ... test the file buffer increase (see bellow)
 -  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
-- eero's somi experiments: https://www.atari-forum.com/viewtopic.php?p=462444#p462444
 - if key == 0, use the SV blitting
 
 Profiling:
