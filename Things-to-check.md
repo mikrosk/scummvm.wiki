@@ -18,13 +18,13 @@ To check:
 - the feeble files intro runs fast as hell without speech and without music (https://www.atari-forum.com/viewtopic.php?p=461753#p461753) ... test the file buffer increase (see bellow)
 -  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - if key == 0, use the SV blitting
+- unify `ClassicCostumeRenderer::proc3` and `AkosRenderer::byleRLEDecode` and rewrite into asm
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
 - increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
 - rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
 - report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with "performance" or similar)
-- proc3 (& rle decoder) being bottleneck: https://www.atari-forum.com/viewtopic.php?p=462442#p462442
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
 - restrict keyword
 - create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with sleep(10) into that
