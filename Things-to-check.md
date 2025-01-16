@@ -15,7 +15,7 @@ To check:
 - automatically detect when to copy fullscreen data without middle buffer?
 - add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
   - https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
-- the feeble files intro runs fast as hell without speech and without music (https://www.atari-forum.com/viewtopic.php?p=461753#p461753) ... test the file buffer increase (see bellow)
+- the feeble files intro runs fast as hell without speech and without music (https://www.atari-forum.com/viewtopic.php?p=461753#p461753, https://www.atari-forum.com/viewtopic.php?p=474409&sid=d19bad1d01e8d3e75316daf043f25ccf#p474409) ... test the file buffer increase (see bellow)
 -  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - if key == 0, use the SV blitting
 - unify `ClassicCostumeRenderer::proc3` and `AkosRenderer::byleRLEDecode` and rewrite into asm
