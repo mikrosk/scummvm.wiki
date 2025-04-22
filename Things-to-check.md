@@ -17,7 +17,7 @@ To check:
 - the feeble files intro runs fast as hell without speech and without music (https://www.atari-forum.com/viewtopic.php?p=461753#p461753, https://www.atari-forum.com/viewtopic.php?p=474409&sid=d19bad1d01e8d3e75316daf043f25ccf#p474409) ... test the file buffer increase (see bellow)
 -  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - if key == 0, use the SV blitting
-- unify `ClassicCostumeRenderer::proc3` and `AkosRenderer::byleRLEDecode` and rewrite into asm
+- rewrite `BaseCostumeRenderer::byleRLEDecode` into asm after merging https://github.com/scummvm/scummvm/pull/6565
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
