@@ -7,7 +7,6 @@ To check:
 - NOVA / SDL screen setup routines
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - tooltips (antoniou79 has worked on it, ask him for advice?) ... maybe better repro with https://www.atari-forum.com/viewtopic.php?p=463449#p463449 ?
-- optimize the c2p routines (register reusage...)
 - dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate (also custom mono/stereo per game)
