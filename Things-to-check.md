@@ -25,7 +25,6 @@ Profiling:
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
 - restrict keyword
 - create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with sleep(10) into that
-- sanitarium/scummvm easymint vs freemint: https://www.atari-forum.com/viewtopic.php?p=468890#p468890 (video playback in aniplay... https://www.atari-forum.com/viewtopic.php?p=468917#p468917)
 
 Research:
 - AGI, Kyra, SCI and SCUMM engines all have separate implementations of PCjr/SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
