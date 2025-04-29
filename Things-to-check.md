@@ -21,7 +21,7 @@ Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
 - increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
 - rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
-- report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with "performance" or similar)
+- report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with [performance](https://bugs.scummvm.org/query?keywords=~performance) or similar)
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
 - restrict keyword
 - create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with sleep(10) into that
