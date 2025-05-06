@@ -3,7 +3,7 @@ Usability:
 
 To check:
 - adding new game (general algorithm: first check available files, then compare?)
-- check percentage fllled of screen in addDirtyRects
+- check percentage filled of screen in addDirtyRects
 - NOVA / SDL screen setup routines
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - tooltips (antoniou79 has worked on it, ask him for advice?) ... repro: https://www.atari-forum.com/viewtopic.php?p=479148#p479148
@@ -25,6 +25,7 @@ Profiling:
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
 - restrict keyword
 - create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with sleep(10) into that
+- check how many times SV blits vs Move16 blits vs normal blits are used
 
 Research:
 - AGI, Kyra, SCI and SCUMM engines all have separate implementations of PCjr/SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
