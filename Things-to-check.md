@@ -23,7 +23,6 @@ Profiling:
 - rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
 - report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with [performance](https://bugs.scummvm.org/query?keywords=~performance) or similar)
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
-- `__restrict` in functions which manually copy to/from pointers (i.e. not using memcpy)
 - create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with sleep(10) into that
 - check how many times SV blits vs Move16 blits vs normal blits are used
 
