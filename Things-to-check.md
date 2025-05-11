@@ -14,7 +14,6 @@ To check:
 - add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
   - https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
 -  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
-- if key == 0, use the SV blitting
 - rewrite `BaseCostumeRenderer::byleRLEDecode` into asm after merging https://github.com/scummvm/scummvm/pull/6565
 
 Profiling:
@@ -23,7 +22,7 @@ Profiling:
 - rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
 - report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with [performance](https://bugs.scummvm.org/query?keywords=~performance) or similar)
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
-- create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with sleep(10) into that
+- create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with `OSystem::delayMillis(10)` into that
 - check how many times SV blits vs Move16 blits vs normal blits are used
 
 Research:
