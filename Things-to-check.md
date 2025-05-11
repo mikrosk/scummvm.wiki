@@ -11,9 +11,7 @@ To check:
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate (also custom mono/stereo per game)
 - automatically detect when to copy fullscreen data without middle buffer?
-- add some 8+3 mapping to https://github.com/mikrosk/scummvm/blob/7a14a262fc6e2d3ea33956967328975d21fddfc1/common/fs.cpp#L329 ? (teenagent.dat etc ... read about /brUs again, maybe we can apply those rules)
-  - https://www.atari-forum.com/viewtopic.php?p=448570#p448570, https://www.atari-forum.com/viewtopic.php?p=449407#p449407
--  mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
+- mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - rewrite `BaseCostumeRenderer::byleRLEDecode` into asm after merging https://github.com/scummvm/scummvm/pull/6565
 
 Profiling:
