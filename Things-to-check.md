@@ -13,6 +13,7 @@ To check:
 - automatically detect when to copy fullscreen data without middle buffer?
 - mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - rewrite `BaseCostumeRenderer::byleRLEDecode` into asm after merging https://github.com/scummvm/scummvm/pull/6565
+- create my own FSNode, that would solve the freemint/tos path conflicts and also I could map long names to 8+3 ones (still, I would need to rename them manually in my scripts)
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
