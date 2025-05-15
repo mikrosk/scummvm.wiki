@@ -2,22 +2,21 @@ Usability:
 - take a look at default shortcuts in SDL version (I use only CTRL+ALT+A and CTRL+U)
 
 To check:
-- adding new game (general algorithm: first check available files, then compare?)
-- check percentage filled of screen in addDirtyRects
 - NOVA / SDL screen setup routines
+- check percentage filled of screen in addDirtyRects
+- automatically detect when to copy fullscreen data without middle buffer?
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - tooltips (antoniou79 has worked on it, ask him for advice?) ... repro: https://www.atari-forum.com/viewtopic.php?p=479148#p479148
 - dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate (also custom mono/stereo per game)
-- automatically detect when to copy fullscreen data without middle buffer?
 - mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
+- adding new game (general algorithm: first check available files, then compare?)
 - rewrite `BaseCostumeRenderer::byleRLEDecode` into asm after merging https://github.com/scummvm/scummvm/pull/6565
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
-- increase file buffer size with setvbuf or by using Common::wrapBufferedWriteStream and disabling stdio buffering
-- rectangle blitting: https://www.atari-forum.com/viewtopic.php?p=449897#p449897
+- MI3: try using Common::wrapBufferedWriteStream and disabling stdio buffering
 - report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with [performance](https://bugs.scummvm.org/query?keywords=~performance) or similar)
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
 - create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with `OSystem::delayMillis(10)` into that
