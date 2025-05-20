@@ -35,3 +35,4 @@ Possible but unlikely:
 
 Other:
 - Playable games: https://www.atari-forum.com/viewtopic.php?p=462012#p462012
+- Update the official docs: https://github.com/scummvm/scummvm/blob/master/doc/docportal/other_platforms/atari.rst (maybe move readme.txt there?)
