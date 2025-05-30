@@ -17,7 +17,7 @@ To check:
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
 - MI3: try using Common::wrapBufferedWriteStream and disabling stdio buffering
-- report (per engine) performance issues in bug tracker (asylum, sherlock ...) (tag those issues with [performance](https://bugs.scummvm.org/query?keywords=~performance) or similar)
+- report (per engine) performance issues in bug tracker (sherlock ...) (tag those issues with [performance](https://bugs.scummvm.org/query?keywords=~performance) or similar)
 - HE games have "save ini files" called too often: https://www.atari-forum.com/viewtopic.php?p=462158#p462158
 - create some simple profiler for one frame (perhaps in the frame limiter class) + rewrite at least some engines with `OSystem::delayMillis(10)` into that
 - check how many times SV blits vs Move16 blits vs normal blits are used
