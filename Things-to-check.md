@@ -13,7 +13,6 @@ To check:
 - custom sample_rate per game rate (also custom mono/stereo per game)
 - mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - adding new game (general algorithm: first check available files, then compare?)
-- rewrite `BaseCostumeRenderer::byleRLEDecode` into asm after merging https://github.com/scummvm/scummvm/pull/6565
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
