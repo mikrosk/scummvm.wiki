@@ -11,7 +11,6 @@ To check:
 - dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
 - optimized path for in:22050 -> out:44100
 - custom sample_rate per game rate (also custom mono/stereo per game)
-- mixCallback()'s memset() calls (https://www.atari-forum.com/viewtopic.php?p=462449#p462449)
 - adding new game (general algorithm: first check available files, then compare?)
 
 Profiling:
