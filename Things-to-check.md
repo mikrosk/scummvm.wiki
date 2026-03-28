@@ -8,7 +8,7 @@ To check:
 - automatically detect when to copy fullscreen data without middle buffer?
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - tooltips (antoniou79 has worked on it, ask him for advice?) ... repro: https://www.atari-forum.com/viewtopic.php?p=479148#p479148, related? https://www.atari-forum.com/viewtopic.php?p=482397&sid=af2fff03e87639ffb34e32e787fa7f6a#p482397
-- dsp mixer: It should just be necessary to replace makeRateConverter() with a new version, and to move the class declaration for RateConverter_Impl into a separate header if you need to inherit from it.
+- dsp mixer
 - adding new game (general algorithm: first check available files, then compare?)
 
 Profiling:
