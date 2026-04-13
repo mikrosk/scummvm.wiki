@@ -7,7 +7,6 @@ To check:
 - check percentage filled of screen in addDirtyRects
 - automatically detect when to copy fullscreen data without middle buffer?
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
-- tooltips (antoniou79 has worked on it, ask him for advice?) ... repro: https://www.atari-forum.com/viewtopic.php?p=479148#p479148, related? https://www.atari-forum.com/viewtopic.php?p=482397&sid=af2fff03e87639ffb34e32e787fa7f6a#p482397
 - dsp mixer
 - adding new game (general algorithm: first check available files, then compare?)
 
@@ -20,6 +19,7 @@ Profiling:
 
 Research:
 - AGI, Kyra, SCI and SCUMM engines all have separate implementations of PCjr/SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
+- maybe I can remove YM emulation code easily from Atari ST games?
 - take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
 - check atari st (4bpp) and amiga (5/6bpp) games whether they can be handled with a faster c2p?
 
