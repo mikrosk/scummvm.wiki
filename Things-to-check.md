@@ -8,7 +8,6 @@ To check:
 - automatically detect when to copy fullscreen data without middle buffer?
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - dsp mixer (not so easy, inputBuffer.read() in mixer already needs to use the DSP...)
-- adding new game (general algorithm: first check available files, then compare?)
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
