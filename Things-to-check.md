@@ -18,7 +18,6 @@ Profiling:
 
 Research:
 - AGI, Kyra, SCI and SCUMM engines all have separate implementations of PCjr/SN76489 which translates very well to the YM (https://www.atari-forum.com/viewtopic.php?p=442039#p442039)
-- take a look at https://github.com/mbitsnbites/libsac for wav compression (4b -> 16b)
 - check atari st (4bpp) and amiga (5/6bpp) games whether they can be handled with a faster c2p?
 
 Possible but unlikely:
