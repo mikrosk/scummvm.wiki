@@ -3,7 +3,6 @@ Usability:
 
 To check:
 - NOVA / SDL screen setup routines
-- mix sound / send MIDI / draw cursor in VBL? => no lag even with I/O
 - check percentage filled of screen in addDirtyRects
 - automatically detect when to copy fullscreen data without middle buffer?
 - fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
