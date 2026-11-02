@@ -2,10 +2,7 @@ Usability:
 - take a look at default shortcuts in SDL version (I use only CTRL+ALT+A and CTRL+U)
 
 To check:
-- NOVA / SDL screen setup routines
-- check percentage filled of screen in addDirtyRects
-- automatically detect when to copy fullscreen data without middle buffer?
-- dsp mixer (not so easy, inputBuffer.read() in mixer already needs to use the DSP...)
+- NOVA / SDL screen setup routines (implement atari sdl backend once it has triple-buffering)
 
 Profiling:
 - how to profile: https://www.atari-forum.com/viewtopic.php?p=443946#p443946
