@@ -5,7 +5,6 @@ To check:
 - NOVA / SDL screen setup routines
 - check percentage filled of screen in addDirtyRects
 - automatically detect when to copy fullscreen data without middle buffer?
-- fullscreen blits with SuperBlitter for single/triple-buffering (perhaps also remove direct&single at least for SV because of that)
 - dsp mixer (not so easy, inputBuffer.read() in mixer already needs to use the DSP...)
 
 Profiling:
